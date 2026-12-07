@@ -1,0 +1,1475 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Southern California Project &amp; Permit Guide | Rob Clark Construction &amp; Design</title>
+  <meta name="description" content="Answer four quick questions to estimate construction budget, Southern California city permit timing, and financing options with Rob Clark Construction &amp; Design.">
+  <style>
+    :root {
+      --masthead: #222222;
+      --gold: #e2be53;
+      --gold-dark: #82610e;
+      --paper: #f6f5f2;
+      --paper-subtle: #eae7e0;
+      --folio: #ffffff;
+      --navy: #1f2d4a;
+      --navy-deep: #141e33;
+      --navy-wash: #eef1f6;
+      --slate: #4a5260;
+      --border: #6e7887;
+      --border-soft: #cfd4dc;
+      --error: #9c2b2b;
+      --error-bg: #fdf1f1;
+      --font-serif: Georgia, "Palatino Linotype", serif;
+      --font-sans: "Avenir Next", "Segoe UI", -apple-system, BlinkMacSystemFont, Roboto, sans-serif;
+    }
+
+    * { box-sizing: border-box; }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: var(--paper);
+      color: var(--navy);
+      font-family: var(--font-sans);
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a[href], button, summary, label, input[type="checkbox"] {
+      cursor: pointer;
+    }
+
+    button:disabled {
+      cursor: not-allowed;
+      opacity: 0.55;
+    }
+
+    :focus-visible {
+      outline: 2px solid var(--navy);
+      outline-offset: 3px;
+    }
+
+    /* Dark architectural masthead echoing robclarkconstruction.com */
+    header.masthead {
+      background: var(--masthead);
+      color: #ffffff;
+      border-bottom: 3px solid var(--gold);
+      padding: 14px 32px;
+    }
+
+    .masthead-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .brand-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      color: #ffffff;
+      min-height: 44px;
+    }
+
+    .brand-monogram {
+      width: 44px;
+      height: 44px;
+      border: 1.5px solid #ffffff;
+      border-radius: 3px;
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      grid-template-rows: repeat(2, 1fr);
+      place-items: center;
+      font-weight: 700;
+      font-size: 13px;
+      line-height: 1;
+      letter-spacing: 0.04em;
+      flex-shrink: 0;
+    }
+
+    .brand-monogram span {
+      display: grid;
+      place-items: center;
+      width: 100%;
+      height: 100%;
+    }
+
+    .brand-monogram span:nth-child(1),
+    .brand-monogram span:nth-child(2) {
+      border-bottom: 1px solid rgba(255, 255, 255, 0.45);
+    }
+
+    .brand-monogram span:nth-child(1),
+    .brand-monogram span:nth-child(3) {
+      border-right: 1px solid rgba(255, 255, 255, 0.45);
+    }
+
+    .brand-words {
+      display: flex;
+      flex-direction: column;
+      gap: 1px;
+    }
+
+    .brand-name {
+      font-size: 17px;
+      font-weight: 500;
+      letter-spacing: -0.01em;
+      line-height: 1.15;
+    }
+
+    .brand-sub {
+      font-size: 11px;
+      letter-spacing: 0.09em;
+      text-transform: uppercase;
+      color: #d0d4dc;
+      line-height: 1.2;
+    }
+
+    .head-right {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      flex-wrap: wrap;
+      font-size: 13.5px;
+    }
+
+    .head-loc {
+      color: #d6dae2;
+    }
+
+    .head-phone {
+      color: var(--gold);
+      font-weight: 600;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      min-height: 44px;
+      padding: 4px 2px;
+      border-bottom: 1px solid transparent;
+    }
+
+    .head-phone:hover {
+      border-bottom-color: var(--gold);
+    }
+
+    /* Main calm split inspired by Resi + Albion Nord */
+    main {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 40px 32px 52px;
+    }
+
+    .wizard-shell {
+      display: grid;
+      grid-template-columns: minmax(280px, 0.88fr) minmax(0, 1.12fr);
+      gap: 52px;
+      align-items: start;
+    }
+
+    .context-col {
+      padding-top: 4px;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .elevation-sketch {
+      width: 100%;
+      max-width: 360px;
+      height: auto;
+      display: block;
+    }
+
+    .context-col h1 {
+      font-family: var(--font-serif);
+      font-weight: 400;
+      font-size: clamp(1.9rem, 3.1vw, 2.45rem);
+      line-height: 1.16;
+      letter-spacing: -0.015em;
+      color: var(--navy);
+      margin: 0;
+    }
+
+    .context-lead {
+      font-size: 15.5px;
+      color: var(--slate);
+      margin: 0;
+      max-width: 390px;
+    }
+
+    .step-trail {
+      list-style: none;
+      margin: 4px 0 0;
+      padding: 16px 0 0;
+      border-top: 1px solid var(--border-soft);
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .trail-btn {
+      width: 100%;
+      min-height: 44px;
+      background: transparent;
+      border: none;
+      padding: 10px 6px;
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 12px;
+      text-align: left;
+      font-family: inherit;
+      font-size: 13.5px;
+      color: var(--slate);
+      border-bottom: 1px solid transparent;
+    }
+
+    .trail-btn.current {
+      color: var(--navy);
+      font-weight: 600;
+      border-bottom-color: var(--navy);
+    }
+
+    .trail-btn.done {
+      color: var(--navy);
+    }
+
+    .trail-btn.done:hover {
+      background: var(--navy-wash);
+    }
+
+    .trail-answer {
+      font-size: 12.5px;
+      font-weight: 500;
+      color: var(--slate);
+      text-align: right;
+    }
+
+    .trail-btn.current .trail-answer {
+      color: var(--gold-dark);
+      font-weight: 600;
+    }
+
+    /* Right calm white folio card */
+    .question-sheet {
+      background: var(--folio);
+      border: 1px solid var(--navy);
+      padding: 36px 40px;
+    }
+
+    .progress-bar-wrap {
+      margin-bottom: 24px;
+    }
+
+    .progress-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 12.5px;
+      color: var(--slate);
+      margin-bottom: 8px;
+    }
+
+    .progress-track {
+      height: 3px;
+      background: var(--paper-subtle);
+      width: 100%;
+    }
+
+    .progress-fill {
+      height: 100%;
+      background: var(--navy);
+      transition: width 0.25s ease;
+    }
+
+    .step-pane {
+      display: none;
+    }
+
+    .step-pane.active {
+      display: block;
+    }
+
+    @media (prefers-reduced-motion: no-preference) {
+      .step-pane.active {
+        animation: fadeIn 0.18s ease;
+      }
+      @keyframes fadeIn {
+        from { opacity: 0; transform: translateY(4px); }
+        to { opacity: 1; transform: translateY(0); }
+      }
+    }
+
+    .q-title {
+      font-family: var(--font-sans);
+      font-size: clamp(1.3rem, 2vw, 1.55rem);
+      font-weight: 600;
+      color: var(--navy);
+      margin: 0 0 6px;
+      line-height: 1.25;
+    }
+
+    .q-hint {
+      font-size: 14px;
+      color: var(--slate);
+      margin: 0 0 22px;
+    }
+
+    .choice-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .choice-grid-2 {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+    }
+
+    .choice-card {
+      width: 100%;
+      min-height: 68px;
+      background: var(--folio);
+      border: 1px solid var(--border);
+      border-radius: 4px;
+      padding: 15px 18px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      text-align: left;
+      font-family: inherit;
+      color: var(--navy);
+      transition: border-color 0.15s ease, background-color 0.15s ease;
+    }
+
+    .choice-card:hover {
+      border-color: var(--navy);
+      background: var(--navy-wash);
+    }
+
+    .choice-card:active {
+      background: #e1e6ef;
+    }
+
+    .choice-card.selected {
+      border: 2px solid var(--navy);
+      background: var(--navy-wash);
+      padding: 14px 17px;
+    }
+
+    .choice-card.size-card {
+      flex-direction: column;
+      align-items: flex-start;
+      justify-content: center;
+      gap: 4px;
+      min-height: 86px;
+    }
+
+    .choice-left {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      min-width: 0;
+    }
+
+    .choice-icon {
+      width: 34px;
+      height: 34px;
+      flex-shrink: 0;
+      color: var(--navy);
+    }
+
+    .choice-chevron {
+      width: 16px;
+      height: 16px;
+      color: var(--border);
+      flex-shrink: 0;
+      transition: transform 0.15s ease, color 0.15s ease;
+    }
+
+    .choice-card:hover .choice-chevron,
+    .choice-card.selected .choice-chevron {
+      color: var(--navy);
+      transform: translateX(2px);
+    }
+
+    .choice-text {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+
+    .choice-name {
+      font-size: 15px;
+      font-weight: 600;
+      color: var(--navy);
+    }
+
+    .choice-desc {
+      font-size: 13px;
+      color: var(--slate);
+    }
+
+    .custom-size-wrap {
+      margin-top: 18px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border-soft);
+    }
+
+    .field-label {
+      display: block;
+      font-size: 13.5px;
+      font-weight: 600;
+      color: var(--navy);
+      margin-bottom: 6px;
+    }
+
+    .field-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+    }
+
+    .text-input {
+      width: 185px;
+      max-width: 100%;
+      min-height: 44px;
+      padding: 10px 12px;
+      border: 1px solid var(--border);
+      border-radius: 4px;
+      font-family: inherit;
+      font-size: 15px;
+      color: var(--navy);
+      background: var(--folio);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .text-input:focus {
+      border-color: var(--navy);
+    }
+
+    .field-error {
+      margin-top: 8px;
+      padding: 9px 12px;
+      background: var(--error-bg);
+      color: var(--error);
+      border-left: 3px solid var(--error);
+      font-size: 13px;
+      display: none;
+    }
+
+    .field-error.visible {
+      display: block;
+    }
+
+    .check-box-row {
+      margin-top: 18px;
+      padding: 14px 16px;
+      min-height: 56px;
+      border: 1px solid var(--border-soft);
+      border-radius: 4px;
+      background: var(--paper);
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+    }
+
+    .check-box-row input[type="checkbox"] {
+      width: 20px;
+      height: 20px;
+      margin-top: 2px;
+      accent-color: var(--navy);
+      flex-shrink: 0;
+    }
+
+    .check-title {
+      display: block;
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--navy);
+    }
+
+    .check-sub {
+      display: block;
+      font-size: 12.5px;
+      color: var(--slate);
+      margin-top: 2px;
+    }
+
+    .step-actions {
+      margin-top: 24px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border-soft);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .btn-back {
+      background: transparent;
+      border: 1px solid var(--border);
+      border-radius: 4px;
+      color: var(--navy);
+      font-family: inherit;
+      font-size: 14px;
+      font-weight: 600;
+      padding: 11px 18px;
+      min-height: 44px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .btn-back:hover {
+      border-color: var(--navy);
+      background: var(--navy-wash);
+    }
+
+    .btn-next {
+      background: var(--navy);
+      border: 1px solid var(--navy);
+      border-radius: 4px;
+      color: #ffffff;
+      font-family: inherit;
+      font-size: 14.5px;
+      font-weight: 600;
+      padding: 11px 24px;
+      min-height: 44px;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .btn-next:hover {
+      background: var(--navy-deep);
+      border-color: var(--navy-deep);
+    }
+
+    /* Result Screen */
+    .result-head {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      margin-bottom: 10px;
+    }
+
+    .result-kicker {
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--gold-dark);
+      letter-spacing: 0.03em;
+    }
+
+    .result-price {
+      font-family: var(--font-serif);
+      font-size: clamp(1.9rem, 3vw, 2.45rem);
+      font-weight: 400;
+      color: var(--navy);
+      line-height: 1.15;
+      margin: 0;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .result-timeline {
+      font-size: 15px;
+      color: var(--slate);
+      margin: 6px 0 20px;
+    }
+
+    .result-timeline strong {
+      color: var(--navy);
+    }
+
+    .simple-breakdown {
+      border-top: 1px solid var(--navy);
+      border-bottom: 1px solid var(--navy);
+      padding: 6px 0;
+      margin-bottom: 18px;
+    }
+
+    .sb-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 12px;
+      padding: 10px 0;
+      border-bottom: 1px solid var(--border-soft);
+      font-size: 14.5px;
+    }
+
+    .sb-row:last-child {
+      border-bottom: none;
+    }
+
+    .sb-row span:first-child {
+      color: var(--slate);
+    }
+
+    .sb-row span:last-child {
+      font-weight: 600;
+      color: var(--navy);
+      font-variant-numeric: tabular-nums;
+      white-space: nowrap;
+    }
+
+    details.extra-notes {
+      background: var(--paper);
+      border: 1px solid var(--border-soft);
+      border-radius: 4px;
+      padding: 6px 16px;
+      margin-bottom: 20px;
+      font-size: 13.5px;
+      color: var(--slate);
+    }
+
+    details.extra-notes summary {
+      font-weight: 600;
+      color: var(--navy);
+      min-height: 44px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      list-style: none;
+    }
+
+    details.extra-notes summary::-webkit-details-marker {
+      display: none;
+    }
+
+    details.extra-notes summary::after {
+      content: "+";
+      font-size: 18px;
+      font-weight: 500;
+      line-height: 1;
+      color: var(--navy);
+      flex-shrink: 0;
+    }
+
+    details.extra-notes[open] summary::after {
+      content: "\2212";
+    }
+
+    .notes-body {
+      padding: 8px 0 10px;
+      border-top: 1px solid var(--border-soft);
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .result-ctas {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .result-ctas .btn-next {
+      width: 100%;
+      padding: 13px 20px;
+    }
+
+    .secondary-row {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 8px;
+    }
+
+    .secondary-row .btn-back {
+      padding: 10px 12px;
+      font-size: 13px;
+      text-align: center;
+    }
+
+    .copy-feedback {
+      min-height: 20px;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--navy);
+      text-align: center;
+      margin-top: 2px;
+    }
+
+    .result-disclaimer {
+      font-size: 12px;
+      color: var(--slate);
+      margin: 12px 0 0;
+      line-height: 1.5;
+    }
+
+    footer.site-foot {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 18px 32px 36px;
+      border-top: 1px solid var(--border-soft);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      font-size: 12.5px;
+      color: var(--slate);
+    }
+
+    footer.site-foot a {
+      color: var(--navy);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+      display: inline-flex;
+      align-items: center;
+      min-height: 44px;
+      padding: 0 2px;
+    }
+
+    @media (max-width: 960px) {
+      main {
+        padding: 28px 24px 44px;
+      }
+      .wizard-shell {
+        grid-template-columns: 1fr;
+        gap: 24px;
+        max-width: 680px;
+        margin: 0 auto;
+      }
+      .elevation-sketch {
+        display: none;
+      }
+      .step-trail {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 6px 18px;
+      }
+      .question-sheet {
+        padding: 28px;
+      }
+    }
+
+    @media (max-width: 600px) {
+      header.masthead {
+        padding: 12px 16px;
+      }
+      main {
+        padding: 20px 16px 36px;
+      }
+      .context-col {
+        gap: 12px;
+      }
+      .step-trail {
+        grid-template-columns: 1fr;
+        padding-top: 12px;
+      }
+      .question-sheet {
+        padding: 20px 18px;
+      }
+      .choice-grid-2 {
+        grid-template-columns: 1fr;
+      }
+      .secondary-row {
+        grid-template-columns: 1fr;
+      }
+      .sb-row {
+        flex-direction: column;
+        gap: 2px;
+      }
+      footer.site-foot {
+        padding: 16px 16px 28px;
+      }
+    }
+
+    @media print {
+      header.masthead .head-right, .context-col, .progress-bar-wrap, .result-ctas, footer.site-foot {
+        display: none !important;
+      }
+      body { background: #ffffff; }
+      .wizard-shell { display: block; }
+      .question-sheet { border: 1px solid #333333; padding: 24px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="masthead">
+    <div class="masthead-inner">
+      <a class="brand-link" href="#top" id="brandHomeLink">
+        <div class="brand-monogram" aria-hidden="true">
+          <span>R</span><span>C</span><span>C</span><span>D</span>
+        </div>
+        <div class="brand-words">
+          <span class="brand-name">Rob Clark</span>
+          <span class="brand-sub">Construction &amp; Design, Inc.</span>
+        </div>
+      </a>
+      <div class="head-right">
+        <span class="head-loc">Claremont &amp; Southern California</span>
+        <a class="head-phone" href="tel:+19518306708">(951) 830-6708</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <div class="wizard-shell">
+      <section class="context-col" aria-label="Guide introduction">
+        <!-- Custom architectural SoCal residence elevation line sketch -->
+        <svg class="elevation-sketch" viewBox="0 0 360 176" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <!-- Ground datum -->
+          <line x1="12" y1="138" x2="348" y2="138" stroke="#1f2d4a" stroke-width="1.5"/>
+          <!-- Main residence & low-pitched hip roof -->
+          <path d="M36 72 L112 36 H248 L324 72 H36 Z" stroke="#1f2d4a" stroke-width="1.4"/>
+          <line x1="112" y1="36" x2="128" y2="72" stroke="#6e7887" stroke-width="0.9"/>
+          <line x1="248" y1="36" x2="232" y2="72" stroke="#6e7887" stroke-width="0.9"/>
+          <rect x="46" y="72" width="268" height="66" stroke="#1f2d4a" stroke-width="1.3"/>
+          <!-- Entry porch overhang & columns -->
+          <rect x="136" y="66" width="88" height="8" stroke="#82610e" stroke-width="1.1"/>
+          <line x1="146" y1="74" x2="146" y2="138" stroke="#1f2d4a" stroke-width="1.2"/>
+          <line x1="214" y1="74" x2="214" y2="138" stroke="#1f2d4a" stroke-width="1.2"/>
+          <rect x="166" y="88" width="28" height="50" stroke="#1f2d4a" stroke-width="1.1"/>
+          <!-- Symmetrical multi-pane windows -->
+          <rect x="64" y="86" width="54" height="32" stroke="#6e7887" stroke-width="1"/>
+          <line x1="91" y1="86" x2="91" y2="118" stroke="#6e7887" stroke-width="0.8"/>
+          <line x1="64" y1="102" x2="118" y2="102" stroke="#6e7887" stroke-width="0.8"/>
+          <rect x="242" y="86" width="54" height="32" stroke="#6e7887" stroke-width="1"/>
+          <line x1="269" y1="86" x2="269" y2="118" stroke="#6e7887" stroke-width="0.8"/>
+          <line x1="242" y1="102" x2="296" y2="102" stroke="#6e7887" stroke-width="0.8"/>
+          <!-- Elevation dimension callout -->
+          <line x1="36" y1="154" x2="324" y2="154" stroke="#6e7887" stroke-width="0.8"/>
+          <line x1="36" y1="150" x2="36" y2="158" stroke="#1f2d4a" stroke-width="1"/>
+          <line x1="324" y1="150" x2="324" y2="158" stroke="#1f2d4a" stroke-width="1"/>
+          <text x="112" y="168" fill="#4a5260" font-size="8.5" font-family="Segoe UI, sans-serif" letter-spacing="1.2">SOCAL DESIGN-BUILD &middot; ELEVATION</text>
+        </svg>
+
+        <h1>Plan your Southern California build.</h1>
+        <p class="context-lead">Answer four quick questions to see a realistic budget and permit timeline before reaching out to Rob Clark Construction &amp; Design.</p>
+
+        <ol class="step-trail" id="stepTrail" aria-label="Guide progress">
+          <li>
+            <button type="button" class="trail-btn current" data-jump="1">
+              <span>1. Project type</span>
+              <span class="trail-answer" id="trail1">In progress</span>
+            </button>
+          </li>
+          <li>
+            <button type="button" class="trail-btn" data-jump="2">
+              <span>2. Planning stage</span>
+              <span class="trail-answer" id="trail2"></span>
+            </button>
+          </li>
+          <li>
+            <button type="button" class="trail-btn" data-jump="3">
+              <span>3. Project size</span>
+              <span class="trail-answer" id="trail3"></span>
+            </button>
+          </li>
+          <li>
+            <button type="button" class="trail-btn" data-jump="4">
+              <span>4. Location &amp; lot</span>
+              <span class="trail-answer" id="trail4"></span>
+            </button>
+          </li>
+          <li>
+            <button type="button" class="trail-btn" data-jump="5" disabled>
+              <span>5. Budget guide</span>
+              <span class="trail-answer" id="trail5"></span>
+            </button>
+          </li>
+        </ol>
+      </section>
+
+      <section class="question-sheet" aria-live="polite" aria-label="Project estimator steps">
+        <div class="progress-bar-wrap" id="progressWrap">
+          <div class="progress-top">
+            <span id="stepCounter">Question 1 of 4</span>
+            <span>Takes about 30 seconds</span>
+          </div>
+          <div class="progress-track">
+            <div class="progress-fill" id="progressFill" style="width: 25%;"></div>
+          </div>
+        </div>
+
+        <!-- STEP 1 -->
+        <div class="step-pane active" id="step1">
+          <h2 class="q-title">What type of project are you planning?</h2>
+          <p class="q-hint">Choose the option that fits your property best.</p>
+
+          <div class="choice-stack" id="typeChoices">
+            <button type="button" class="choice-card" data-type="remodel">
+              <span class="choice-left">
+                <svg class="choice-icon" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+                  <path d="M5 17L18 7L31 17" stroke="currentColor" stroke-width="1.4"/>
+                  <path d="M9 15V29H27V15" stroke="currentColor" stroke-width="1.4"/>
+                  <line x1="18" y1="15" x2="18" y2="29" stroke="currentColor" stroke-width="1.1"/>
+                </svg>
+                <span class="choice-text">
+                  <span class="choice-name">Residential remodel or addition</span>
+                  <span class="choice-desc">Kitchen, bath, room addition, or whole-home restoration</span>
+                </span>
+              </span>
+              <svg class="choice-chevron" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M6 3.5L10.5 8L6 12.5" stroke="currentColor" stroke-width="1.5"/></svg>
+            </button>
+
+            <button type="button" class="choice-card" data-type="custom">
+              <span class="choice-left">
+                <svg class="choice-icon" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+                  <rect x="7" y="13" width="22" height="16" stroke="currentColor" stroke-width="1.4"/>
+                  <path d="M4 14L18 6L32 14" stroke="currentColor" stroke-width="1.4"/>
+                  <rect x="15" y="20" width="6" height="9" stroke="currentColor" stroke-width="1.2"/>
+                </svg>
+                <span class="choice-text">
+                  <span class="choice-name">Custom home design-build</span>
+                  <span class="choice-desc">Ground-up custom residence from plans through final inspection</span>
+                </span>
+              </span>
+              <svg class="choice-chevron" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M6 3.5L10.5 8L6 12.5" stroke="currentColor" stroke-width="1.5"/></svg>
+            </button>
+
+            <button type="button" class="choice-card" data-type="outdoor">
+              <span class="choice-left">
+                <svg class="choice-icon" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+                  <line x1="5" y1="11" x2="31" y2="11" stroke="currentColor" stroke-width="1.5"/>
+                  <line x1="9" y1="11" x2="9" y2="27" stroke="currentColor" stroke-width="1.3"/>
+                  <line x1="27" y1="11" x2="27" y2="27" stroke="currentColor" stroke-width="1.3"/>
+                  <line x1="5" y1="27" x2="31" y2="27" stroke="currentColor" stroke-width="1.4"/>
+                </svg>
+                <span class="choice-text">
+                  <span class="choice-name">Outdoor living &amp; exterior</span>
+                  <span class="choice-desc">Covered patio, landscape hardscaping, drainage, or yard development</span>
+                </span>
+              </span>
+              <svg class="choice-chevron" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M6 3.5L10.5 8L6 12.5" stroke="currentColor" stroke-width="1.5"/></svg>
+            </button>
+
+            <button type="button" class="choice-card" data-type="commercial">
+              <span class="choice-left">
+                <svg class="choice-icon" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+                  <rect x="7" y="7" width="22" height="22" stroke="currentColor" stroke-width="1.4"/>
+                  <rect x="12" y="12" width="4" height="4" stroke="currentColor" stroke-width="1.2"/>
+                  <rect x="20" y="12" width="4" height="4" stroke="currentColor" stroke-width="1.2"/>
+                  <rect x="12" y="20" width="4" height="4" stroke="currentColor" stroke-width="1.2"/>
+                  <rect x="20" y="20" width="4" height="4" stroke="currentColor" stroke-width="1.2"/>
+                </svg>
+                <span class="choice-text">
+                  <span class="choice-name">Commercial build-out</span>
+                  <span class="choice-desc">Tenant improvement, retail/office interior build-out, or ground-up</span>
+                </span>
+              </span>
+              <svg class="choice-chevron" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M6 3.5L10.5 8L6 12.5" stroke="currentColor" stroke-width="1.5"/></svg>
+            </button>
+          </div>
+        </div>
+
+        <!-- STEP 2 -->
+        <div class="step-pane" id="step2">
+          <h2 class="q-title">Where are you in the planning stage?</h2>
+          <p class="q-hint">Rob Clark handles design, structural engineering, and city permitting in-house when needed.</p>
+
+          <div class="choice-stack" id="stageChoices">
+            <button type="button" class="choice-card" data-stage="full">
+              <span class="choice-text">
+                <span class="choice-name">Need design, engineering &amp; permits</span>
+                <span class="choice-desc">Starting from scratch and want full design-build handling through city sign-off</span>
+              </span>
+              <svg class="choice-chevron" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M6 3.5L10.5 8L6 12.5" stroke="currentColor" stroke-width="1.5"/></svg>
+            </button>
+
+            <button type="button" class="choice-card" data-stage="concept">
+              <span class="choice-text">
+                <span class="choice-name">Have rough ideas or sketches</span>
+                <span class="choice-desc">Know the layout you want and need stamped drawings plus city plan check</span>
+              </span>
+              <svg class="choice-chevron" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M6 3.5L10.5 8L6 12.5" stroke="currentColor" stroke-width="1.5"/></svg>
+            </button>
+
+            <button type="button" class="choice-card" data-stage="ready">
+              <span class="choice-text">
+                <span class="choice-name">Plans &amp; permits ready to build</span>
+                <span class="choice-desc">Approved architectural plans in hand and looking for a build quote and schedule</span>
+              </span>
+              <svg class="choice-chevron" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M6 3.5L10.5 8L6 12.5" stroke="currentColor" stroke-width="1.5"/></svg>
+            </button>
+          </div>
+
+          <div class="step-actions">
+            <button type="button" class="btn-back" data-prev="1">Back</button>
+            <button type="button" class="btn-next" data-next="3">Continue</button>
+          </div>
+        </div>
+
+        <!-- STEP 3 -->
+        <div class="step-pane" id="step3">
+          <h2 class="q-title">Roughly how large is the project area?</h2>
+          <p class="q-hint">Choose an approximate size band or enter your own square footage.</p>
+
+          <div class="choice-grid-2" id="sizeChoices">
+            <button type="button" class="choice-card size-card" data-slot="0">
+              <span class="choice-name" id="szTitle0">Small Scope</span>
+              <span class="choice-desc" id="szDesc0">Around 250 sq ft (bath or single room)</span>
+            </button>
+            <button type="button" class="choice-card size-card" data-slot="1">
+              <span class="choice-name" id="szTitle1">Medium Scope</span>
+              <span class="choice-desc" id="szDesc1">Around 600 sq ft (kitchen &amp; living or addition)</span>
+            </button>
+            <button type="button" class="choice-card size-card" data-slot="2">
+              <span class="choice-name" id="szTitle2">Large Scope</span>
+              <span class="choice-desc" id="szDesc2">Around 1,200 sq ft (multi-room remodel)</span>
+            </button>
+            <button type="button" class="choice-card size-card" data-slot="3">
+              <span class="choice-name" id="szTitle3">Full Property</span>
+              <span class="choice-desc" id="szDesc3">Around 2,200 sq ft (whole-home transformation)</span>
+            </button>
+          </div>
+
+          <div class="custom-size-wrap">
+            <label class="field-label" for="customSqftInput">Or enter exact area (sq ft)</label>
+            <div class="field-row">
+              <input class="text-input" type="number" id="customSqftInput" min="100" max="25000" placeholder="e.g. 850" inputmode="numeric">
+              <button type="button" class="btn-back" id="applyCustomBtn">Use this size</button>
+            </div>
+            <div class="field-error" id="sizeError" role="alert">Please enter a project area between 100 and 25,000 sq ft.</div>
+          </div>
+
+          <div class="step-actions">
+            <button type="button" class="btn-back" data-prev="2">Back</button>
+            <button type="button" class="btn-next" data-next="4">Continue</button>
+          </div>
+        </div>
+
+        <!-- STEP 4 -->
+        <div class="step-pane" id="step4">
+          <h2 class="q-title">Which Southern California area is the property in?</h2>
+          <p class="q-hint">Local jurisdiction and site conditions affect California permitting and earthwork costs.</p>
+
+          <div class="choice-grid-2" id="areaChoices">
+            <button type="button" class="choice-card size-card" data-area="foothill">
+              <span class="choice-name">Claremont &amp; Foothills</span>
+              <span class="choice-desc">Claremont, Upland, La Verne, Glendora</span>
+            </button>
+            <button type="button" class="choice-card size-card" data-area="inland">
+              <span class="choice-name">Inland Empire</span>
+              <span class="choice-desc">Corona, Riverside, Ontario, Fontana</span>
+            </button>
+            <button type="button" class="choice-card size-card" data-area="oc">
+              <span class="choice-name">Orange County &amp; Coastal</span>
+              <span class="choice-desc">Irvine, Newport, Anaheim, South OC</span>
+            </button>
+            <button type="button" class="choice-card size-card" data-area="la">
+              <span class="choice-name">Los Angeles County / SGV</span>
+              <span class="choice-desc">Pasadena, San Gabriel Valley, LA City</span>
+            </button>
+          </div>
+
+          <label class="check-box-row">
+            <input type="checkbox" id="slopeCheck">
+            <span>
+              <span class="check-title">Sloped lot, hillside grading, or structural wall changes</span>
+              <span class="check-sub">Retaining walls, soils engineering, or load-bearing beam work typically adds site prep and review time.</span>
+            </span>
+          </label>
+
+          <div class="step-actions">
+            <button type="button" class="btn-back" data-prev="3">Back</button>
+            <button type="button" class="btn-next" id="showResultBtn">See my estimate</button>
+          </div>
+        </div>
+
+        <!-- STEP 5: RESULT -->
+        <div class="step-pane" id="step5">
+          <div class="result-head">
+            <div class="result-kicker" id="resKicker">Estimated Southern California budget range</div>
+            <p class="result-price" id="resPrice">$158,000 - $226,000</p>
+          </div>
+
+          <p class="result-timeline" id="resTimeline">Typical timeline: <strong>5 to 7 months</strong> (includes design, CA city plan check, and build).</p>
+
+          <div class="simple-breakdown" aria-label="Main budget categories">
+            <div class="sb-row">
+              <span>Construction and skilled trades</span>
+              <span id="resBuild">$122,000 - $172,000</span>
+            </div>
+            <div class="sb-row">
+              <span>Design, engineering and city permits</span>
+              <span id="resDesign">$19,000 - $28,000</span>
+            </div>
+            <div class="sb-row">
+              <span>Site prep and finish allowances</span>
+              <span id="resSite">$17,000 - $26,000</span>
+            </div>
+          </div>
+
+          <details class="extra-notes">
+            <summary>View financing, Title 24 &amp; contingency notes</summary>
+            <div class="notes-body" id="resNotesBody"></div>
+          </details>
+
+          <div class="result-ctas">
+            <a class="btn-next" id="emailRobBtn" href="mailto:robclarkconstruction@me.com">Email this summary to Rob Clark</a>
+            <div class="secondary-row">
+              <button type="button" class="btn-back" id="copyBtn">Copy summary</button>
+              <button type="button" class="btn-back" id="printBtn">Print / PDF</button>
+              <button type="button" class="btn-back" id="restartBtn">Start again</button>
+            </div>
+            <div class="copy-feedback" id="copyFeedback" aria-live="polite"></div>
+          </div>
+
+          <p class="result-disclaimer">
+            Illustrative Southern California planning ranges only, not a binding contractor bid. Exact costs, soils requirements, and city fees are verified during your site walk with Rob Clark Construction &amp; Design.
+          </p>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-foot">
+    <span>Rob Clark Construction &amp; Design, Inc. &middot; Southern California &middot; (951) 830-6708</span>
+    <span>
+      Concept prototype by <a href="https://rizqiauliawidianto.github.io" target="_blank" rel="noopener">Rizqi Aulia Widianto</a> &middot;
+      <a href="https://github.com/rizqiauliawidianto/socal-design-build-guide" target="_blank" rel="noopener">Source</a>
+    </span>
+  </footer>
+
+  <script>
+    (function () {
+      const TYPES = {
+        remodel: {
+          label: "Remodel / Addition",
+          lowRate: 215, highRate: 305,
+          baseDesign: [11000, 17500],
+          months: [4, 6],
+          bands: [
+            [250, "Bath / Single Room", "Around 250 sq ft (bath or single room)"],
+            [600, "Kitchen & Living", "Around 600 sq ft (kitchen or room addition)"],
+            [1200, "Multi-Room Remodel", "Around 1,200 sq ft (expanded layout)"],
+            [2200, "Whole-Home", "Around 2,200 sq ft (full home restoration)"]
+          ]
+        },
+        custom: {
+          label: "Custom Home",
+          lowRate: 285, highRate: 410,
+          baseDesign: [32000, 52000],
+          months: [11, 16],
+          bands: [
+            [1800, "Single-Storey", "Around 1,800 sq ft (3 bed custom plan)"],
+            [2600, "Family Residence", "Around 2,600 sq ft (4 bed SoCal build)"],
+            [3500, "Executive Home", "Around 3,500 sq ft (custom architectural)"],
+            [4800, "Estate Build", "Around 4,800 sq ft (large custom lot)"]
+          ]
+        },
+        outdoor: {
+          label: "Outdoor Living",
+          lowRate: 62, highRate: 105,
+          baseDesign: [3500, 6500],
+          months: [2, 3],
+          bands: [
+            [400, "Covered Patio", "Around 400 sq ft (patio cover & concrete)"],
+            [900, "Yard & Hardscape", "Around 900 sq ft (pavers, lighting & planting)"],
+            [1600, "Full Outdoor Lounge", "Around 1,600 sq ft (kitchen, fire & shade)"],
+            [2800, "Complete Exterior", "Around 2,800 sq ft (estate yard & walls)"]
+          ]
+        },
+        commercial: {
+          label: "Commercial Build",
+          lowRate: 145, highRate: 235,
+          baseDesign: [14000, 26000],
+          months: [4, 8],
+          bands: [
+            [1000, "Suite / Studio", "Around 1,000 sq ft (retail or clinic suite)"],
+            [2500, "Office Build-Out", "Around 2,500 sq ft (tenant improvement)"],
+            [5000, "Large Commercial", "Around 5,000 sq ft (multi-zone interior)"],
+            [10000, "Ground-Up / Shell", "Around 10,000 sq ft (full site development)"]
+          ]
+        }
+      };
+
+      const STAGES = {
+        full:    { label: "Full design-build",   designMult: 1.00, extraMonths: [2, 3] },
+        concept: { label: "Rough ideas",         designMult: 0.72, extraMonths: [1, 2] },
+        ready:   { label: "Plans & permits ready", designMult: 0.15, extraMonths: [0, 0] }
+      };
+
+      const AREAS = {
+        foothill: { label: "Claremont & Foothills", mult: 1.03 },
+        inland:   { label: "Inland Empire",         mult: 0.96 },
+        oc:       { label: "Orange County",         mult: 1.12 },
+        la:       { label: "LA County / SGV",       mult: 1.08 }
+      };
+
+      const state = {
+        step: 1,
+        maxReached: 1,
+        type: null,
+        stage: "full",
+        sqft: 600,
+        area: "foothill",
+        slope: false
+      };
+
+      const el = (id) => document.getElementById(id);
+      const fmtUSD = (n) => "$" + (Math.round(n / 1000) * 1000).toLocaleString("en-US");
+      const fmtMo = (n) => "$" + Math.round(n).toLocaleString("en-US") + "/mo";
+
+      function updateSizeCards() {
+        const t = TYPES[state.type || "remodel"];
+        t.bands.forEach((b, i) => {
+          el("szTitle" + i).textContent = b[1];
+          el("szDesc" + i).textContent = b[2];
+          const card = el("sizeChoices").children[i];
+          card.dataset.sqm = String(b[0]);
+          card.classList.toggle("selected", state.sqft === b[0]);
+        });
+      }
+
+      function computeResult() {
+        const t = TYPES[state.type || "remodel"];
+        const s = STAGES[state.stage];
+        const a = AREAS[state.area];
+
+        const buildLow = state.sqft * t.lowRate * a.mult * 0.86;
+        const buildHigh = state.sqft * t.highRate * a.mult * 0.86;
+
+        let designLow = t.baseDesign[0] * s.designMult;
+        let designHigh = t.baseDesign[1] * s.designMult;
+        if (state.stage !== "ready" && (state.type === "remodel" || state.type === "commercial")) {
+          designLow += state.sqft * 6 * s.designMult;
+          designHigh += state.sqft * 10 * s.designMult;
+        }
+
+        let siteLow = (buildLow * 0.14) + (state.slope ? 14000 : 0);
+        let siteHigh = (buildHigh * 0.14) + (state.slope ? 28000 : 0);
+        if (state.slope && state.stage !== "ready") {
+          designLow += 3500;
+          designHigh += 6500;
+        }
+
+        const totalLow = buildLow + designLow + siteLow;
+        const totalHigh = buildHigh + designHigh + siteHigh;
+        const midTotal = (totalLow + totalHigh) / 2;
+
+        const mLow = t.months[0] + s.extraMonths[0] + (state.slope ? 1 : 0);
+        const mHigh = t.months[1] + s.extraMonths[1] + (state.slope ? 2 : 0);
+
+        const helocMo = (midTotal * 0.08) / 12;
+        const r = 0.0725 / 12;
+        const n = 240;
+        const loanMo = (midTotal * 0.85) * (r * Math.pow(1 + r, n)) / (Math.pow(1 + r, n) - 1);
+
+        return {
+          t, s, a,
+          buildLow, buildHigh, designLow, designHigh, siteLow, siteHigh,
+          totalLow, totalHigh, midTotal, mLow, mHigh, helocMo, loanMo
+        };
+      }
+
+      function render() {
+        updateSizeCards();
+
+        for (let i = 1; i <= 5; i++) {
+          el("step" + i).classList.toggle("active", state.step === i);
+        }
+
+        const prog = el("progressWrap");
+        if (state.step <= 4) {
+          prog.style.display = "block";
+          el("stepCounter").textContent = "Question " + state.step + " of 4";
+          el("progressFill").style.width = (state.step * 25) + "%";
+        } else {
+          prog.style.display = "none";
+        }
+
+        const trailTexts = {
+          1: state.type ? TYPES[state.type].label : "In progress",
+          2: state.maxReached >= 2 ? STAGES[state.stage].label : "",
+          3: state.maxReached >= 3 ? state.sqft.toLocaleString("en-US") + " sq ft" : "",
+          4: state.maxReached >= 4 ? AREAS[state.area].label : "",
+          5: state.maxReached >= 5 ? "Ready" : ""
+        };
+
+        for (let i = 1; i <= 5; i++) {
+          el("trail" + i).textContent = trailTexts[i];
+        }
+
+        document.querySelectorAll("#stepTrail .trail-btn").forEach((btn) => {
+          const s = Number(btn.dataset.jump);
+          btn.classList.toggle("current", s === state.step);
+          btn.classList.toggle("done", s < state.step || (s <= state.maxReached && s !== state.step));
+          btn.disabled = s > state.maxReached;
+        });
+
+        document.querySelectorAll("#typeChoices .choice-card").forEach((b) => {
+          b.classList.toggle("selected", b.dataset.type === state.type);
+        });
+        document.querySelectorAll("#stageChoices .choice-card").forEach((b) => {
+          b.classList.toggle("selected", b.dataset.stage === state.stage);
+        });
+        document.querySelectorAll("#areaChoices .choice-card").forEach((b) => {
+          b.classList.toggle("selected", b.dataset.area === state.area);
+        });
+        el("slopeCheck").checked = state.slope;
+
+        const r = computeResult();
+        el("resPrice").textContent = fmtUSD(r.totalLow) + " - " + fmtUSD(r.totalHigh);
+        el("resTimeline").innerHTML = "Typical timeline: <strong>" + r.mLow + " to " + r.mHigh + " months</strong>"
+          + (state.stage === "ready" ? " (construction schedule)." : " (includes design, CA city plan check, and build).");
+
+        el("resBuild").textContent = fmtUSD(r.buildLow) + " - " + fmtUSD(r.buildHigh);
+        el("resDesign").textContent = fmtUSD(r.designLow) + " - " + fmtUSD(r.designHigh);
+        el("resSite").textContent = fmtUSD(r.siteLow) + " - " + fmtUSD(r.siteHigh);
+
+        const notes = [];
+        notes.push("<strong>Financing preview:</strong> Around " + fmtMo(r.helocMo) + " on an interest-only HELOC (8.0% est.), or ~" + fmtMo(r.loanMo) + " on a 20-year renovation loan (7.25%, 15% down).");
+        notes.push("<strong>California Title 24 &amp; permits:</strong> City plan check, structural stamps, and Title 24 energy compliance are separated cleanly in the second line item above.");
+        notes.push("<strong>Recommended contingency (10%):</strong> Plan an extra " + fmtUSD(r.totalLow * 0.1) + " - " + fmtUSD(r.totalHigh * 0.1) + " reserve for hidden framing or utility upgrades during demolition.");
+        if (state.slope) {
+          notes.push("<strong>Sloped lot / structural allowance:</strong> Includes +" + fmtUSD(14000) + " - " + fmtUSD(28000) + " for grading, retaining walls, or engineered steel/LVL beams.");
+        }
+        el("resNotesBody").innerHTML = notes.map((n) => "<div>" + n + "</div>").join("");
+
+        const summaryText = [
+          "Rob Clark Construction & Design Project Summary",
+          "Project Type: " + r.t.label + " (" + state.sqft.toLocaleString("en-US") + " sq ft)",
+          "Planning Stage: " + r.s.label,
+          "Location: " + r.a.label + (state.slope ? " (Sloped lot / structural work)" : ""),
+          "Estimated Budget: " + fmtUSD(r.totalLow) + " - " + fmtUSD(r.totalHigh),
+          "  - Construction & trades: " + fmtUSD(r.buildLow) + " - " + fmtUSD(r.buildHigh),
+          "  - Design, engineering & city permits: " + fmtUSD(r.designLow) + " - " + fmtUSD(r.designHigh),
+          "  - Site prep & finish allowances: " + fmtUSD(r.siteLow) + " - " + fmtUSD(r.siteHigh),
+          "Typical Timeline: " + r.mLow + " to " + r.mHigh + " months"
+        ].join("\n");
+
+        state.summaryText = summaryText;
+        const subject = encodeURIComponent("Project Estimate Summary: " + r.t.label + " (" + r.a.label + ")");
+        const body = encodeURIComponent("Hi Rob Clark team,\n\nI ran an initial estimate using the SoCal project guide and would like to discuss next steps:\n\n" + summaryText + "\n\nBest callback number / timeline:\n");
+        el("emailRobBtn").href = "mailto:robclarkconstruction@me.com?subject=" + subject + "&body=" + body;
+      }
+
+      function goToStep(n) {
+        state.step = n;
+        if (n > state.maxReached) state.maxReached = n;
+        render();
+        window.scrollTo({ top: 0, behavior: "auto" });
+      }
+
+      el("typeChoices").addEventListener("click", (e) => {
+        const btn = e.target.closest(".choice-card");
+        if (!btn) return;
+        state.type = btn.dataset.type;
+        state.sqft = TYPES[state.type].bands[1][0];
+        el("customSqftInput").value = "";
+        el("sizeError").classList.remove("visible");
+        goToStep(2);
+      });
+
+      el("stageChoices").addEventListener("click", (e) => {
+        const btn = e.target.closest(".choice-card");
+        if (!btn) return;
+        state.stage = btn.dataset.stage;
+        goToStep(3);
+      });
+
+      el("sizeChoices").addEventListener("click", (e) => {
+        const btn = e.target.closest(".choice-card");
+        if (!btn) return;
+        const idx = Number(btn.dataset.slot);
+        state.sqft = TYPES[state.type || "remodel"].bands[idx][0];
+        el("customSqftInput").value = "";
+        el("sizeError").classList.remove("visible");
+        goToStep(4);
+      });
+
+      el("applyCustomBtn").addEventListener("click", () => {
+        const raw = Number(el("customSqftInput").value);
+        if (!raw || raw < 100 || raw > 25000) {
+          el("sizeError").classList.add("visible");
+          el("customSqftInput").focus();
+          return;
+        }
+        el("sizeError").classList.remove("visible");
+        state.sqft = Math.round(raw);
+        goToStep(4);
+      });
+
+      el("areaChoices").addEventListener("click", (e) => {
+        const btn = e.target.closest(".choice-card");
+        if (!btn) return;
+        state.area = btn.dataset.area;
+        render();
+      });
+
+      el("slopeCheck").addEventListener("change", (e) => {
+        state.slope = e.target.checked;
+        render();
+      });
+
+      el("showResultBtn").addEventListener("click", () => goToStep(5));
+
+      document.querySelectorAll("[data-prev]").forEach((b) => {
+        b.addEventListener("click", () => goToStep(Number(b.dataset.prev)));
+      });
+      document.querySelectorAll("[data-next]").forEach((b) => {
+        b.addEventListener("click", () => goToStep(Number(b.dataset.next)));
+      });
+      el("stepTrail").addEventListener("click", (e) => {
+        const btn = e.target.closest(".trail-btn");
+        if (!btn || btn.disabled) return;
+        goToStep(Number(btn.dataset.jump));
+      });
+
+      el("copyBtn").addEventListener("click", () => {
+        const text = state.summaryText || "";
+        const done = () => {
+          el("copyFeedback").textContent = "Summary copied to your clipboard.";
+          setTimeout(() => { el("copyFeedback").textContent = ""; }, 2600);
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(text).then(done).catch(() => fallbackCopy(text, done));
+        } else {
+          fallbackCopy(text, done);
+        }
+      });
+
+      function fallbackCopy(text, cb) {
+        const ta = document.createElement("textarea");
+        ta.value = text;
+        ta.style.position = "fixed";
+        ta.style.opacity = "0";
+        document.body.appendChild(ta);
+        ta.select();
+        try { document.execCommand("copy"); } catch (_) {}
+        document.body.removeChild(ta);
+        cb();
+      }
+
+      el("printBtn").addEventListener("click", () => window.print());
+      el("restartBtn").addEventListener("click", () => {
+        state.step = 1;
+        state.maxReached = 1;
+        state.type = null;
+        render();
+      });
+      el("brandHomeLink").addEventListener("click", (e) => {
+        e.preventDefault();
+        goToStep(1);
+      });
+
+      const params = new URLSearchParams(window.location.search);
+      const qStep = Number(params.get("step"));
+      if (qStep >= 2 && qStep <= 5) {
+        state.type = "remodel";
+        state.step = qStep;
+        state.maxReached = qStep;
+      }
+
+      render();
+    })();
+  </script>
+</body>
+</html>
